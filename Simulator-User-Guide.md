@@ -1,6 +1,3 @@
-Simulator User Guide
-====================
-
 The project is structured using Python packages and modules. Modules are used to hold function definitions and statements, while packages are used to group modules together.
 
 The three modules that form it can be used independently from each other.
@@ -412,7 +409,7 @@ Section ***run_options*** contains keys relative to the simulation itself:
 
 -   **cluster_size**, indicating that the node must be part of a cluster above a certain size (containing more than a minimum of nodes); if this option is chosen, then the key “min_cluster_size” must be defined
 
--   **realistic**, indicating that the node must meet the criteria indicated by our model
+-   **realistic**, indicating that the node must meet the criteria indicated by the HINT model
 
 **min_cluster_size**  , integer, mandatory if `intra_support_type == cluster_size`, it is the minimum number of nodes that a cluster must contain for its nodes to be considered operative
 
@@ -420,7 +417,7 @@ Section ***run_options*** contains keys relative to the simulation itself:
 
 -   **node_interlink**, indicating that the node must have a dependency link with the other network (another node to depend upon)
 
--   **realistic**, indicating that the node must meet the criteria indicated by our model
+-   **realistic**, indicating that the node must meet the criteria indicated by the HINT model
 
 **save_death_cause**  boolean, optional, defaults to false, it indicates whether or not to save additional statistics detailing the reasons for node failure
 
@@ -428,7 +425,7 @@ Section ***run_options*** contains keys relative to the simulation itself:
 
 ### Example
 
-This example shows how to write a configuration file for `sim_cascades.py` to run a simulation using our model for cascading failures. Listing 5 shows the configuration file, Listing 6 shows the log printed by the simulator when running.
+This example shows how to write a configuration file for `sim_cascades.py` to run a simulation using the HINT model for cascading failures. Listing 5 shows the configuration file, Listing 6 shows the log printed by the simulator when running.
 
 ```INI
 [paths]
