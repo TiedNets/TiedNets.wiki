@@ -30,7 +30,7 @@ NetworkX can generate topologies suitable for communications networks, using the
 
 The topology of a network only indicates what nodes are part of the network and how they are connected. The output of graph generation models does not provide any indication about the position of nodes, nor does it specify the role of each node. Additional work is needed to create (or import) all the supplementary information characterizing our networks. Positions and roles can imported automatically or assigned according to different patterns, that can be specified separately for the power and communications networks. There is also the option of assigning a specific role to some (or all) nodes in a network.
 
-Once the networks have been generated (or imported) and enriched with the desired features, their interdependencies can be created. Our generation module supports multiple strategies for dependency assignment, such as the one-to-one model and the k-n model, explained [here](https://github.com/TiedNets/TiedNets/wiki/Failure-propagation-models) Basic rules set by interdependence models can be complemented with additional rules for establishing dependencies between nodes with a particular role, or positioned nearby.
+Once the networks have been generated (or imported) and enriched with the desired features, their interdependencies can be created. Our generation module supports multiple strategies for dependency assignment, such as the one-to-one model and the k-n model, explained [here](https://github.com/TiedNets/TiedNets/wiki/Failure-propagation-models). Basic rules set by interdependence models can be complemented with additional rules for establishing dependencies between nodes with a particular role, or positioned nearby.
 
 ### Output format
 
