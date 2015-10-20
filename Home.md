@@ -35,8 +35,6 @@ The topology of a network only indicates what nodes are part of the network and 
 
 Once the networks have been generated (or imported) and enriched with the desired features, their interdependencies can be created. Our generation module supports multiple strategies for dependency assignment, such as the one-to-one model and the k-n model. Basic rules set by interdependence models can be complemented with additional rules for establishing dependencies between nodes with a particular role, or positioned nearby.
 
-It is possible to minimize the loss of information when converting a k-n dependency assignment to a one-to-one interdependency, using the maximum matching algorithm. The generation model offers the option to generate the interdependency graph as well as its maximum matching. This eliminates the need to calculate the matching at the time of the simulation, and ensures the chosen matching is the same for every simulation run.
-
 ### Output format
 
 We had to decide how to make the results of the first stage of the pipeline (network creation) available to the next stage (simulation). We decided to adopt an exchange format to save the generated graphs, making them available in case we wanted to examine them or run more simulations later. Our format of choice for graph representation is [GraphML](http://graphml.graphdrawing.org/). It is a XML-based open specification providing semantics to represent graphs, multigraphs and nested graphs . It supports for the semantic definition of custom attributes for graph nodes and edges (better than plain XML syntax). This format is well supported by the NetworkX library, which can use it to export graphs and import them back without loss of information.
