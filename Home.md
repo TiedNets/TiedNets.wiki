@@ -14,7 +14,7 @@ An additional constraint is that tools used in the pipeline must be suitable for
 
 ### Network representation
 
-Each of the interdependent networks can be represented by its own graph. In theoretic explanations, we called the power grid graph `G_{pow}` and the communications network graph `G_{com}`. However, throughout the software the power grid is called `A` while the communications network is called `B`. Dependencies between the two networks are represented by sets of arcs. Formally, these arcs need to be part of their own graph. This third graph is accessory to the other two graphs, it contains all their nodes, but none of their arcs. The only arcs present in this graph, called `Inter`, are the arcs representing dependencies between the power and communications networks. Figure 1 shows how we build our representation of interdependent networks.
+Each of the interdependent networks can be represented by its own graph. In theoretic explanations, we called the power grid graph *G<sub>pow</sub>* and the communications network graph *G<sub>com</sub>*. However, throughout the software the power grid is called `A` while the communications network is called `B`. Dependencies between the two networks are represented by sets of arcs. Formally, these arcs need to be part of their own graph. This third graph is accessory to the other two graphs, it contains all their nodes, but none of their arcs. The only arcs present in this graph, called `Inter`, are the arcs representing dependencies between the power and communications networks. Figure 1 shows how we build our representation of interdependent networks.
 
 ![Network representation diagram](http://s20.postimg.org/mvmh9xzz1/Network_representation.png)
 **Figure 1.** Composite representation of interdependent networks.
@@ -30,7 +30,7 @@ NetworkX can generate topologies suitable for communications networks, using the
 
 The topology of a network only indicates what nodes are part of the network and how they are connected. The output of graph generation models does not provide any indication about the position of nodes, nor does it specify the role of each node. Additional work is needed to create (or import) all the supplementary information characterizing our networks. Positions and roles can imported automatically or assigned according to different patterns, that can be specified separately for the power and communications networks. There is also the option of assigning a specific role to some (or all) nodes in a network.
 
-Once the networks have been generated (or imported) and enriched with the desired features, their interdependencies can be created. Our generation module supports multiple strategies for dependency assignment, such as the one-to-one model and the k-n model. Basic rules set by interdependence models can be complemented with additional rules for establishing dependencies between nodes with a particular role, or positioned nearby.
+Once the networks have been generated (or imported) and enriched with the desired features, their interdependencies can be created. Our generation module supports multiple strategies for dependency assignment, such as the one-to-one model and the k-n model, explained [here](https://github.com/TiedNets/TiedNets/wiki/Failure-propagation-models) Basic rules set by interdependence models can be complemented with additional rules for establishing dependencies between nodes with a particular role, or positioned nearby.
 
 ### Output format
 
