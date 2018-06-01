@@ -132,7 +132,7 @@ Section ***build_b*** contains keys used for the construction of the communicati
 
 **relays**  integer, mandatory if `roles != same`, it is the number of relay roles to assign, excluding the ones that have a preassigned role
 
-**control_center**  integer, mandatory if `roles != same`, it is the number of control center roles to assign, excluding the ones that have a preassigned role
+**control_centers**  integer, mandatory if `roles != same`, it is the number of control center roles to assign, excluding the ones that have a preassigned role
 
 **layout**  string, mandatory, it is the layout used to position the nodes; uses the keys “span”, “center_x” and “center_y”; it can assume these values:
 
@@ -251,7 +251,7 @@ seed = 128
 ```
 **Listing 1:** Example configuration file for the coupled network generator using the RT-nested-Smallworld model
 
-![Generation example](http://s20.postimg.org/scix9jxi5/Generation_example.png)
+![Generation example](http://s20.postimg.cc/scix9jxi5/Generation_example.png)
 
 **Figure 1:** Coupled network system created using the configuration file in Listing 1
 
@@ -343,7 +343,7 @@ xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns
 ```
 **Listing 4:**Example JSON file for fixing node roles
 
-![Import example](http://s20.postimg.org/pu1tmm15p/Import_Example.png)
+![Import example](http://s20.postimg.cc/pu1tmm15p/Import_Example.png)
 
 **Figure 2:** Coupled network system obtained using the configuration file in Listing 3. The network on the left has been imported from Listing 5, and its nodes have the roles specified in Listing 6. The network on the right has been generated.
 
