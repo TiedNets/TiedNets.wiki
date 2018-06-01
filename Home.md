@@ -16,7 +16,7 @@ An additional constraint is that tools used in the pipeline must be suitable for
 
 Each of the interdependent networks can be represented by its own graph. In theoretic explanations, we called the power grid graph *G<sub>pow</sub>* and the communications network graph *G<sub>com</sub>*. However, throughout the software the power grid is called `A` while the communications network is called `B`. Dependencies between the two networks are represented by sets of arcs. Formally, these arcs need to be part of their own graph. This third graph is accessory to the other two graphs, it contains all their nodes, but none of their arcs. The only arcs present in this graph, called `Inter`, are the arcs representing dependencies between the power and communications networks. Figure 1 shows how we build our representation of interdependent networks.
 
-![Network representation diagram](https://s20.postimg.cc/3qj806lax/Network_representation.png)
+![Network representation diagram](https://s20.postimg.cc/scix9jxi5/Generation_example.png)
 **Figure 1.** Composite representation of interdependent networks.
 
 Each graph is saved to its own file. The graphs are meant to be used together rather than merged in a single graph. This approach has the advantage that it lets us create and analyze each network independently. Overall, data duplication is kept minimal, even though nodes in `A` and `B` also appear in `Inter`, most of the information related to those nodes, such as their role and position, is omitted in `Inter`.
