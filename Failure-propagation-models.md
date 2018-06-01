@@ -1,6 +1,6 @@
 Several models have been proposed to study the spreading of failures in interdependent networks. Most of these works focus on the power grid and the communications network, and share a common framework according to which both networks can be represented as undirected graphs. In particular, the power grid is modeled as a graph *G<sub>pow</sub> = (V<sub>pow</sub>, E<sub>pow</sub>)*, while the communications network as a graph *G<sub>com</sub> = (V<sub>com</sub>, E<sub>com</sub>)*. Dependencies between nodes in the different networks are represented as a set *E<sub>dep</sub>* of edges between nodes in the two graphs. Due to the dependencies defined by the set *E<sub>dep</sub>*, a node failure in one network may cause the failure of other nodes within the same network, as well as on the other network. Failure propagation models differ in how they assign interdependencies between networks and in how they define the conditions that a node must meet in order to be considered operational. Figure 1 summarizes the graphical notations adopted for nodes and links in this chapter.
 
-<img src="http://s20.postimg.org/efpk6ge3h/legend_full.png" alt="Legend" width="530"/>
+<img src="http://s20.postimg.cc/efpk6ge3h/legend_full.png" alt="Legend" width="530"/>
 
 **Figure 1:** Graphical notation used for nodes and links in Figures
 
@@ -15,7 +15,7 @@ The Uniform model assumes that all nodes, in both the power and communications n
 
 **Interdependencies.** This model assumes the so called *one-to-one* dependency, that is, a node *u* in a network depends on exactly one node *v* in the other network, and, vice-versa, *v* depends only on *u*. To represent this, we consider the edges in *E<sub>dep</sub>* to be undirected, and the inter-degree of each node to be exactly one. Figure 2 shows the structure of the Uniform model.
 
-<img src="http://s20.postimg.org/bhslcr6fx/Uniform_model_structure.png" alt="Structure of the Uniform model" width="270"/>
+<img src="http://s20.postimg.cc/bhslcr6fx/Uniform_model_structure.png" alt="Structure of the Uniform model" width="270"/>
 
 **Figure 2:** Structure of the Uniform model showing a 1-to-1 dependency
 
@@ -27,7 +27,7 @@ Let *GC(G<sub>pow</sub>)* and *GC(G<sub>com</sub>)* be the set of currently oper
 
 Given the above failure propagation conditions, we provide in Algorithm Simulation the framework used to determine the failure propagation. We denote by *F<sup>0</sup>* the initial set of failed nodes at time *t=0*, and we assume for simplicity that nodes initially fail in the power network, i.e., we assume *F<sup>0</sup> ⊆ V<sub>pow</sub>*. A similar approach can be used to consider nodes initially failed in the communications network, or in both networks. Additionally, we denote by *F<sub>pow</sub><sup>t</sup>* and *V<sub>pow</sub><sup>t</sup>* the set of nodes that at round *t* are failed and operational, respectively. We use a similar notation, *F<sub>com</sub><sup>t</sup>* and *V<sub>com</sub><sup>t</sup>*, for the communications network.
 
-![Uniform model simulation algorithm](http://s20.postimg.org/hdmj05lr1/Uniform_model_simulation_algorithm.png)
+![Uniform model simulation algorithm](http://s20.postimg.cc/hdmj05lr1/Uniform_model_simulation_algorithm.png)
 
 **Figure 3:** Algorithm to simulate cascading failures according to the Uniform model
 
@@ -37,7 +37,7 @@ Given the initial failed nodes, the failure conditions are checked in phases. In
 
 The Small Clusters (SC) model is more advanced and takes into account different roles of nodes in the communications network, more complex network interdependencies and failure propagation schemes. In particular, this model introduces two types of nodes in the communications network, *control nodes* and *relay nodes*. Control nodes are responsible for controlling the functionality of the nodes in the power grid, while relay nodes provide the communications infrastructure of the communications network. We refer to the set of control nodes as *V<sub>cc</sub>*, and to the set of relay nodes as *V<sub>rl</sub>*. Therefore, *V<sub>com</sub> = V<sub>cc</sub> ∪ V<sub>rl</sub>*. Figure 4 shows the structure of the SC model. Only the roles of nodes in the communications network are considered.
 
-<img src="http://s20.postimg.org/dnmw799wd/Small_Clusters_model_structure.png" alt="Structure of the Small Clusters model" width="270"/>
+<img src="http://s20.postimg.cc/dnmw799wd/Small_Clusters_model_structure.png" alt="Structure of the Small Clusters model" width="270"/>
 
 **Figure 4:** Structure of the Uniform model showing a k-n dependency
 
@@ -51,7 +51,7 @@ In the SC model, the propagation of failures across networks is determined using
 
 The SC model significantly improves previous approaches, however it still overlooks several important aspects of real systems. In particular, all nodes in the power networks are considered homogeneous, while in real power system we observe nodes which produce energy, transfer energy, and distribute energy. In addition, the size of a component alone is not sufficient to determine its capability to operate. For instance, a group of substations will not be able to distribute any energy if it is not connected to any power plant. Finally, the SC model only considers logical dependencies of power nodes with the control center. It does not consider that such control can only be realized if the power nodes can access the communications network through a relay node to communicate with their control center. In the next section we introduce our realistic failure propagation model, which takes into account these aspects of real systems.
 
-![Small Clusters model simulation algorithm](http://s20.postimg.org/uj2169fml/Small_Clusters_model_simulation_algorithm.png)
+![Small Clusters model simulation algorithm](http://s20.postimg.cc/uj2169fml/Small_Clusters_model_simulation_algorithm.png)
 
 **Figure 5:** Algorithm to simulate cascading failures according to the Small Clusters model
 
@@ -70,7 +70,7 @@ Logical dependencies occur between nodes in the power network and control center
 
 Finally, we introduce a new kind of physical dependencies between power nodes and communications nodes. In fact, although a power node is controlled by a control center, this control is only possible if the power node can access the communications network. For this reason, in our model each node in the power network has a physical dependency with a relay node, which is used to access the communications network. We represent such dependencies with the set of directional inter-arcs *A<sub>info</sub>*. Note that the dependencies in *A<sub>ctrl</sub>* indicate the required logical information-exchange with the control center, while the dependencies in *A<sub>info</sub>* refer to actual links used to exchange such information.
 
-<img src="http://s20.postimg.org/fth71rdct/HINT_model_structure.png" alt="Structure of the HINT model" width="270"/>
+<img src="http://s20.postimg.cc/fth71rdct/HINT_model_structure.png" alt="Structure of the HINT model" width="270"/>
 
 **Figure 6:** Structure of the Uniform model showing a realistic dependency
 
@@ -84,6 +84,6 @@ The access to the communications network is necessary but not sufficient to ensu
 
 Finally, a node *v* in the transmission and distribution network can be operational only if it receives power from a generator. We model this by allowing *v* to be functional only if there exists at least a path in the power network that connects *v* to a generator which is currently operational. In other words, a distribution or transmission node *v* fails if *∀ q ∈ V<sub>gen</sub>* s.t. *op(q)*, *path(v, q) = Ø*.
 
-![HINT model simulation algorithm](http://s20.postimg.org/n5mn7avkt/HINT_model_simulation_algorithm.png)
+![HINT model simulation algorithm](http://s20.postimg.cc/n5mn7avkt/HINT_model_simulation_algorithm.png)
 
 **Figure 7:** Algorithm to simulate cascading failures according to the HINT model
